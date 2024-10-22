@@ -1,7 +1,8 @@
 ### ESQUEMA E/R
 
-![Esquema E_R.drawio.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/c79d8044-b9e4-4698-9cde-4c3b3a2ba099/5f79a872-7476-4418-a869-2730a07870ce/Esquema_E_R.drawio.png)
+![Modelo relacional drawio](https://github.com/user-attachments/assets/86193fd6-67a9-4114-8044-6cee31c5cd8d)
+
 
 ### MODELO RELACIONAL
 
-![Modelo relacional.drawio.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/c79d8044-b9e4-4698-9cde-4c3b3a2ba099/9201cc74-67f3-4fa7-b68e-6b3c4a7cb024/Modelo_relacional.drawio.png)
+![Esquema E_R drawio](https://github.com/user-attachments/assets/24124807-ad7f-422b-b51e-13b54292141d)
