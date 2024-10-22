@@ -6,3 +6,10 @@
 ### MODELO RELACIONAL
 
 ![Esquema E_R drawio](https://github.com/user-attachments/assets/24124807-ad7f-422b-b51e-13b54292141d)
+
+
+
+
+Esquema E/R -> https://viewer.diagrams.net/?tags=%7B%7D&lightbox=1&highlight=0000ff&edit=_blank&layers=1&nav=1#G1slgejh1Zvi13Wi2DkdW3Y-zfx-omiDS4
+
+Modelo relacional -> https://viewer.diagrams.net/?tags=%7B%7D&lightbox=1&highlight=0000ff&edit=_blank&layers=1&nav=1#G1BMgCpn3BmRa-x543zPGPnXd3JAp0UsbX
