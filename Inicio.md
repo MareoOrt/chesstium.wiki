@@ -6,7 +6,7 @@ En esta sección se presenta un posible esquema entidad-relación y el modelo re
 
 **Nota:** No es definitivo que el juego tenga una base de datos.
 
-Enlace a la página del esquema E/R y modelo relacional
+Enlace a la página del esquema E/R y modelo relacional [Requisitos Funcionales del Proyecto]
 
 ## Reglas Cuánticas
 
