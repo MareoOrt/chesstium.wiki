@@ -4,7 +4,7 @@
 
 En esta sección se presenta un posible esquema entidad-relación y el modelo relacional de la base de datos para Chesstium. **Nota:** No es definitivo que el juego tenga una base de datos.
 
-[Enlace a la página del esquema E/R y modelo relacional]()
+[Enlace a la página del esquema E/R y modelo relacional](https://github.com/MareoOrt/chesstium/wiki/Requisitos-Funcionales-del-Proyecto)
 
 ## Reglas Cuánticas
 
