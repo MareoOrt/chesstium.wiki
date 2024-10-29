@@ -71,4 +71,4 @@ El nivel de dificultad de la IA será configurable, permitiendo que el jugador a
 
 - **RF25: Leyes cuánticas**
     
-    Las leyes cuánticas serán aplicadas con base en como están explicadas [[aquí](https://www.notion.so/Reglas-Cu-nticas-125154e7359e801daaaaea8c1ad7e862?pvs=21)](https://www.notion.so/Reglas-Cu-nticas-125154e7359e801daaaaea8c1ad7e862?pvs=21).
+    Las leyes cuánticas serán aplicadas con base en como están explicadas [aquí](https://github.com/MareoOrt/chesstium/wiki/Reglas-Cu%C3%A1nticas).
