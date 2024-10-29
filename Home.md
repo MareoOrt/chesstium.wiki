@@ -19,4 +19,6 @@ Lista de los requisitos funcionales del proyecto Chesstium.
 [Enlace a la página de requisitos funcionales](https://github.com/MareoOrt/chesstium/wiki/Requisitos-Funcionales-del-Proyecto)
 
 
+### Otros
+
 [Enlace a la carpeta en Google Drive](https://drive.google.com/drive/folders/1_m3wMR4ALuiHn41bQ1LTJNxXwnqNiDq6?usp=drive_link)
